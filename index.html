@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>Gisheitana Royal </title>
+
+    <!-- Lien vers le fichier CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="android-chrome-192x192.png" type="image/png">
+
+
+</head>
+<body>
+
+    <!-- ================= HEADER / NAVBAR ================= -->
+    <header class="header">
+
+        <!-- LOGO -->
+        <a href="index.html">
+        <image src="gisheitana_LOGO.png" alt="Gisheitana logo" class="logo"> 
+        </a>
+    
+
+        <!-- MENU DE NAVIGATION -->
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="menu.html" onclick="loadPage(event, 'menu.html')">Carta</a></li>
+                <li><a href="events.html" onclick="loadPage(event, 'events.html')">Eventos</a></li>
+                <li><a href="reservation.html" class="btn-reserver" onclick="loadPage(event, 'reservation.html')">Reservar</a></li>
+            </ul>
+        </nav>
+        <script src="app.js"></script>
+
+
+    </header>
+    <main id="content">
+    <!-- ================= SECTION HERO (IMAGE + SLOGAN) ================= -->
+    <section class="hero">
+
+        <!-- 👉 IMAGE DE FOND À AJOUTER DANS LE CSS -->
+        <!-- Une image élégante de cocktails / bar premium -->
+
+        <div class="hero-content">
+            <h2>Más que beber,<br>vivir la experiencia</h2>
+            <p>Coctelería premium · Servicio VIP · Experiencias exclusivas</p>
+
+            <!-- Bouton réservation -->
+            <a href="reservation.html" class="btn-principal" onclick="loadPage(event, 'reservation.html')">Reservar ahora</a>
+        </div>
+
+    </section>
+
+    <!-- ================= SECTION PRÉSENTATION ================= -->
+    <section class="presentation">
+
+        <h3>Bienvenido a Gisheitana Royale</h3>
+
+        <p>
+            Gisheitana Royal es una coctelería premium dedicada a una clientela
+            exigente en busca de experiencias únicas, mixología de alto nivel
+            y un servicio VIP personalizado.
+        </p>
+
+    </section>
+
+    <!-- ================= SECTION 3 PILIERS ================= -->
+    <section class="piliers">
+
+        <div class="pilier">
+            <h4>🍸 Sala</h4>
+            <p>
+                Servicio VIP, atención personalizada y confort de alto nivel
+                para una experiencia elegante y exclusiva.
+            </p>
+        </div>
+
+        <div class="pilier">
+            <h4>🍹 Barra</h4>
+            <p>
+                Mixología de alto nivel con cócteles de autor,
+                clásicos reinventados y mocktails refinados.
+            </p>
+        </div>
+
+        <div class="pilier">
+            <h4>🎉 Eventos</h4>
+            <p>
+                Catas, presentaciones de marcas y eventos privados
+                alrededor de bebidas premium.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- ================= SECTION APPEL À L'ACTION ================= -->
+    <section class="cta">
+
+        <h3>Vive una experiencia única</h3>
+        <p>Reserva tu mesa y sumérgete en el universo de Gisheitana Royale</p>
+        <br> <br>
+
+        <a href="reservation.html" class="btn-principal" onclick="loadPage(event, 'reservation.html')">Reservar una mesa</a>
+        <br><br>
+        
+        
+        <button onclick="adminLogin()" 
+        style="margin-top:20px; padding:10px; background:#444; color:#fff; border:none; cursor:pointer;">
+        Acceso administrador
+        </button>
+        
+
+       <div id="adminArea" style="display:none; margin-top:20px;">
+       <button onclick="showReservations()"  style="padding:10px; background:#d4af37; border:none; cursor:pointer;">
+       Ver todas las reservas
+       </button>
+
+
+      <div id="allReservations" style="margin-top:10px;"></div>
+      <button onclick="clearReservations()" style="padding:10px; background:#d4af37; border:none; cursor:pointer;" >
+      🗑️ Supprimer toutes les réservations
+      </button>
+
+      </div>
+
+
+
+    </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+
+        <p>📍 Passatge a la Mar 1, 07181 Portal Nous, Illes Balears</p>
+        <p>© 2026 Gisheitana Royal - Todos los derechos reservados</p>
+
+    </footer>
+
+
+</body>
+</html>

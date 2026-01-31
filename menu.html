@@ -1,0 +1,425 @@
+<style>
+.menu-section{
+  padding:80px 10%;
+  background:#0b0b0b;
+  color:rgb(166, 165, 165);
+  font-family:Arial,Helvetica,sans-serif
+}
+.menu-title{text-align:center;margin-bottom:60px}
+.menu-title h2{color:#d4af37;font-size:42px;letter-spacing:2px}
+.menu-title p{color:#bbb}
+
+.menu-category{margin-bottom:70px}
+.menu-category h3{
+  color:#d4af37;
+  font-size:28px;
+  border-bottom:1px solid #d4af37;
+  padding-bottom:10px;
+  margin-bottom:25px
+}
+.menu-item{
+  display:flex;
+  justify-content:space-between;
+  gap:20px;
+  padding:10px 0;
+  border-bottom:1px dashed rgba(255,255,255,.1)
+}
+.menu-item-info h4{font-size:17px;margin-bottom:4px}
+.menu-item-info p{font-size:13px;color:#bbb}
+.menu-price{color:#d4af37;font-weight:bold}
+
+@media(max-width:768px){
+  .menu-section{padding:50px 6%}
+  .menu-item{flex-direction:column}
+}
+
+.menu-icon {
+  width: 18px;
+  height: 18px;
+  margin-left: 6px;
+  vertical-align: middle;
+}
+
+</style>
+
+<section class="menu-section">
+
+<div class="menu-title">
+  <h2>Carta de bebida Gisheitana</h2>
+  <p>Mixología Premium · Vinos · Destilados · Champagne · Soft Drinks</p>
+</div>
+
+<!-- SIGNATURE COCKTAILS -->
+<div class="menu-category">
+<h3>Signature Cocktails</h3>
+
+<div class="menu-item"><div class="menu-item-info"><h4>TOKIO ISLAND</h4><p>Whisky Nikka, saké Junmai, licor de ciruela, bitter orange, flambage</p></div><div class="menu-price">20€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>MEXICAN SMOKER</h4><p>Mezcal, vermut rojo, sirope de higo, bitter cacao, ahumado</p></div><div class="menu-price">16€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>GISETH BLUE</h4><p>Tequila, Cointreau, curaçao blue, limón, glitter & oro</p></div><div class="menu-price">15€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>FLAMING WINTER</h4><p>Cointreau, naranja, cacao, ron overproof, fuego en mesa</p></div><div class="menu-price">18€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>AITANA’S FOREST</h4><p>Brandy, frutos del bosque, frambuesa, oporto</p></div><div class="menu-price">14€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>CARIBBEAN COAST</h4><p>Ron añejo, fruta pasión, vainilla, lima, clara de huevo</p></div><div class="menu-price">12€</div></div>
+
+</div>
+
+<!-- MOCKTAILS -->
+<div class="menu-category">
+<h3>Alta Mixología Sin Alcohol</h3>
+
+<div class="menu-item"><div class="menu-item-info"><h4>MOCKMULE (0.0%)</h4><p>Ginger beer 0.0%, melocotón, jengibre, lima</p></div><div class="menu-price">9€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>CHEIKH'S PEARL (0.0%)</h4><p>Pera bio, flor de saúco, limón, tónica premium</p></div><div class="menu-price">8€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>MOJITO ROSA (0.0%)</h4><p>Sirope de rosa Monin, zumo de lima recién exprimido, goma morena, agua con gas, hierbabuena fresca, pétalos de rosa comestibles, rosa fresca y hojas de hierbabuena</p></div><div class="menu-price">14€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>PIÑA COLADA (0.0%)</h4><p>Agua de coco, zumo de piña, crema de coco, rodaja de piña deshidratada y coco rallado</p></div><div class="menu-price">11€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>BLOODY MARIE (0.0%)</h4><p>Kombucha ginger-limon, zumo de tomate ecológico, zumo de limón recién exprimido, salsa Worcestershire, Tabasco, sal, pimienta, apio, pomelo verde deshidratado</p></div><div class="menu-price">7€</div></div>
+
+</div>
+
+<!-- CLASSIC COCKTAILS -->
+<div class="menu-category">
+<h3>Clásicos & Alternativos Premium</h3>
+
+<div class="menu-item"><div class="menu-item-info"><h4>Dry Martini</h4><p>Ginebra Tanqueray, vermut seco</p></div><div class="menu-price">13€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Negroni</h4><p>Ginebra, vermut rojo, Campari</p></div><div class="menu-price">12€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Old Fashioned</h4><p>Bourbon, azúcar, bitter</p></div><div class="menu-price">9€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Margarita</h4><p>Tequila, Cointreau, lima</p></div><div class="menu-price">15€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Espresso Martini</h4><p>Vodka Belvedere, café, licor café</p></div><div class="menu-price">12€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>COSMOPOLITAN</h4><p>Vodka Belvedere, Cointreau, Zumo arándano rojo, Zumo lima, Twist naranja</p></div><div class="menu-price">12€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>FIG COSMOPOLITAN</h4><p>Vodka Belvedere, Cointreau, Zumo arándano rojo, Zumo lima, Sirope de higo, Pincho arándano seco-higo seco</p></div><div class="menu-price">14€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>DAIQUIRI</h4><p>Ron blanco, Zumo lima, Goma casera, Solución salina</p></div><div class="menu-price">7€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>GREENISH DAIQUIRI</h4><p>Ron blanco, Zumo lima, Goma casera, Solución salina, Sirope pepino, Hojas albahaca</p></div><div class="menu-price">9€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>GREENISH DAIQUIRI 0.0% REMAKE</h4><p>Appletiser, Agua gas, Zumo lima</p></div><div class="menu-price">9€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>CHERRY MARGARITA</h4><p>Tequila blanco, Cointreau, Zumo de lima, Goma casera, Licor de cereza, Sal, Cereza escarchada</p></div><div class="menu-price">18€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>CHERRY MARGARITA 0.0% REMAKE</h4><p>Reducción frutos bosque, Belvoir raspberry & rose</p></div><div class="menu-price">10€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>MANHATTAN</h4><p>Rye whisky, Vermut rojo, Angostura aromatic bitter</p></div><div class="menu-price">12€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>PISCO SOUR</h4><p>Pisco Quebranta, Zumo lima, Goma casera, Clara huevo, Angostura bitter</p></div><div class="menu-price">12€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>WHISKY SOUR</h4><p>Bourbon Woodford reserve, Zumo lima, Goma casera, Clara huevo, Angostura bitter</p></div><div class="menu-price">11€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>GIN SOUR</h4><p>Dry gin Tanqueray, Zumo lima, Goma casera, Clara huevo, Angostura bitter</p></div><div class="menu-price">12€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>PORNSTAR MARTINI</h4><p>Vodka Belvedere, Pure maracuya, Licor vainilla, Sirope vainilla, Zumo lima, Clara de huevo, Cava Brut</p></div><div class="menu-price">14€</div></div>
+
+<div class="menu-item"><div class="menu-item-info"><h4>FRENCH 75</h4><p>Dry gin, Zumo limón, Goma casera, Cava Brut, Twist limón</p></div><div class="menu-price">11€</div></div>
+
+<div class="menu-item"><div class="menu-item-info"><h4>BOULEVARDIER</h4><p>Bourbon Woodford reserve, Campari, Vermut rojo, Angostura naranja bitter</p></div><div class="menu-price">12€</div></div>
+
+<div class="menu-item"><div class="menu-item-info"><h4>MOJITO</h4><p>Ron blanco, Zumo lima, Goma casera, Hierbabuena fresca, Agua gas, Hoja hierbabuena, Twist lima</p></div><div class="menu-price">11€</div></div>
+
+<div class="menu-item"><div class="menu-item-info"><h4>MOJITO KIWI</h4><p>Ron blanco, Kiwi, Zumo lima, Goma casera, Hierbabuena fresca, Agua gas, Rodaja kiwi, Hoja hierbabuena</p></div><div class="menu-price">13€</div></div>
+
+<div class="menu-item"><div class="menu-item-info"><h4>MOJITO CIRUELA</h4><p>Ron blanco, Licor ciruela, Ciruela, Zumo lima, Goma casera, Hierbabuena fresca, Agua gas, Hoja hierbabuena</p></div><div class="menu-price">13€</div></div>
+
+<div class="menu-item"><div class="menu-item-info"><h4>MOJITO SANDIA</h4><p>Ron blanco, Rodaja sandía, Zumo lima, Goma casera, Hierbabuena fresca, Agua gas, Hoja hierbabuena</p></div><div class="menu-price">13€</div></div>
+
+<div class="menu-item"><div class="menu-item-info"><h4>MOJITO ROSA</h4><p>Ron blanco, Sirope rosa, Zumo lima, Goma casera, Hierbabuena fresca, Agua gas, Pétalos de rosa, Hoja hierbabuena</p></div><div class="menu-price">13€</div></div>
+
+<div class="menu-item"><div class="menu-item-info"><h4>PIÑA COLADA</h4><p>Ron blanco, Zumo piña, Crema coco, Piña deshidratada, Coco rallado</p></div><div class="menu-price">9€</div></div>
+
+<div class="menu-item"><div class="menu-item-info"><h4>BLOODY MARIE</h4><p>Vodka Belvedere, Zumo tomate, Zumo limón, Salsa Worcestershire, Tabasco</p></div><div class="menu-price">11€</div></div>
+
+
+
+</div>
+
+<!-- CANAPÉS -->
+<div class="menu-category">
+<h3>Canapés & Picoteo</h3>
+
+<div class="menu-item"><div class="menu-item-info"><h4>Tabla de quesos franceses pasteurizado (2 pax)</h4><p>Selección premium</p></div><div class="menu-price">23€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Jamón Ibérico (2 pax)</h4><p>Extremadura · 30 meses</p></div><div class="menu-price">12€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Ceviche de lubina (2 pax)</h4><p>Lubina fresca, leche de tigre <img src="v-label.avif" alt="Vegetariano" class="menu-icon"></p></div><div class="menu-price">24€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Brioche trufa & burrata (2 pax)</h4><p>Rúcula, miel trufada</p></div><div class="menu-price">17€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Tartar de calabaza vegano (2 pax)</h4><p>Granada, nueces, tomillo <img src="v-label.avif" alt="Vegetariano" class="menu-icon"></p></div><div class="menu-price">5€</div></div>
+
+</div>
+
+<!-- WHISKY -->
+<div class="menu-category">
+<h3>Whisky & Bourbons Premium</h3>
+
+<div class="menu-item"><div class="menu-item-info"><h4>Four Roses single barrel BOURBON</h4></div><div class="menu-price">15,50€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Woodford reserve BOURBON</h4></div><div class="menu-price">6€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Rittenhouse Rye 100 RYE WHISKY</h4></div><div class="menu-price">20,50€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Jack Daniels RYE WHISKY</h4></div><div class="menu-price">7€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Macallan 12 double cask SCOTCH WHISKY</h4></div><div class="menu-price">20,50€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Ardebeg 10 SCOTCH ISLAY AHUMADO</h4></div><div class="menu-price">18,90€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Nikka from the barrel JAPANESE WHISKY</h4></div><div class="menu-price">18,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Jameson black barrel IRISH WHISKY</h4></div><div class="menu-price">9,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Johnnie Walker blue label LUXURY LABEL</h4></div><div class="menu-price">45,00€</div></div>
+
+</div>
+
+<!-- GINEBRAS -->
+<div class="menu-category">
+<h3>Ginebras</h3>
+
+<div class="menu-item"><div class="menu-item-info"><h4>Tanqueray N10 LONDON DRY</h4></div><div class="menu-price">7,90€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Bombay sapphire premium cru LONDON DRY</h4></div><div class="menu-price">10,50€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Nolet’s HOLLAND DRY</h4></div><div class="menu-price">12,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Hendrick’s BOTANIC GIN</h4></div><div class="menu-price">7,90€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Gin mare BOTANIC GIN</h4></div><div class="menu-price">8,90€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Monkey 47 BOTANICS GIN</h4></div><div class="menu-price">13,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Roku gin JAPANESE CITRIC GIN</h4></div><div class="menu-price">5,90€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Le tribute CITRIC GIN</h4></div><div class="menu-price">8,00€</div></div>
+
+
+</div>
+
+<!-- VODKAS -->
+<div class="menu-category">
+<h3>Vodkas</h3>
+
+<div class="menu-item"><div class="menu-item-info"><h4>Belvedere</h4></div><div class="menu-price">6€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Grey Goose</h4></div><div class="menu-price">8€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Beluga Gold Line</h4></div><div class="menu-price">32€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Ciroc pineapple flavour FRENCH</h4></div><div class="menu-price">15,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Suntory Haku JAPONAIS VODKA</h4></div><div class="menu-price">7,50€</div></div>
+
+</div>
+
+<!-- RONES -->
+<div class="menu-category">
+<h3>Rones</h3>
+
+<div class="menu-item"><div class="menu-item-info"><h4>Plantation 3 stars WHITTE</h4></div><div class="menu-price">3,50€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Clement canne bleue MARTINICA WHITE</h4></div><div class="menu-price">7,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Barceló imperial AGED GOLD DOMINICANA</h4></div><div class="menu-price">8,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Brugal 1888 gran reserva COCOA</h4></div><div class="menu-price">7,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Mount gay eclipse AGEST GOLD BARBADOS</h4></div><div class="menu-price">4,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Santa teresa 1796 3PLE GOLD AGED VENEZOLANO PR.</h4></div><div class="menu-price">13,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>ZACAPA 23 GOLD AGED GUATEMALA PR.</h4></div><div class="menu-price">15,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Flor de caña 12 NICARAGUA GOLD AGED PR.</h4></div><div class="menu-price">9,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Zacapa XO GUATEMALA GOLD AGED PR+</h4></div><div class="menu-price">31,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Appleton 21 AGED JAMAICA GOLD PR+</h4></div><div class="menu-price">48,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Clement VSOP AGRÍCOLA GOLD FRANCE PR</h4></div><div class="menu-price">11,90€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Smith & Cross AGED TRADITIONAL GOLD JAMAICA PR+</h4></div><div class="menu-price">25,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Appleton 12 AGED JAMAICA GOLD PR+</h4></div><div class="menu-price">25,00€</div></div>
+
+
+</div>
+
+<!-- TEQUILAS -->
+<div class="menu-category">
+<h3>Tequilas </h3>
+
+<div class="menu-item"><div class="menu-item-info"><h4>Casa dragones LUXURY MEXICAN WHITE</h4></div><div class="menu-price">87,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Volcán de mi tierra blanco MEXICAN WHITE</h4></div><div class="menu-price">12,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Fortaleza blanco ARTESANO MEXICAN WHITE</h4></div><div class="menu-price">36,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Don Julio 1942 LUXURY MEXICAN REPOSED</h4></div><div class="menu-price">42,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Clase azul LUXURY MEXICAN REPOSED</h4></div><div class="menu-price">45,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Patron reposado MEXICAN REPOSED</h4></div><div class="menu-price">13,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Gran patron platinum LUXURY MEXICAN PR+</h4></div><div class="menu-price">50,00€</div></div>
+
+
+</div>
+
+<!-- Mezcales -->
+<div class="menu-category">
+<h3>Mezcales </h3>
+<div class="menu-item"><div class="menu-item-info"><h4>Del maguey vida ORGANIC MEXICAN</h4></div><div class="menu-price">10,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Ilegal reposado HOMEMADE MEXICAN</h4></div><div class="menu-price">25,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Clase azul mezcal guerrero 100% AGAVE MEXICAN</h4></div><div class="menu-price">27,90€</div></div>
+
+</div>
+
+<!-- Aperitivos premium -->
+<div class="menu-category">
+<h3>Aperitivos premium </h3>
+
+<div class="menu-item"><div class="menu-item-info"><h4>Carpano antica formula mas dulce TOP ITALIAN</h4></div><div class="menu-price">12,90€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Coochi di torino 1891 ITALIAN</h4></div><div class="menu-price">16,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Lustau FRESH SPAIN</h4></div><div class="menu-price">6,90€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Martini riserva speciale rosato CLASSIC ITALIAN</h4></div><div class="menu-price">13,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Aperitivo selection Montenegro CLASSIC VENEZIA</h4></div><div class="menu-price">6,50€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Campari CLASSIC ITALIAN</h4></div><div class="menu-price">7,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Aperol spritz CAMPARI ITALIAN</h4></div><div class="menu-price">13,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Túnel hierbas dulces ANÍS MALLORQUÍN</h4></div><div class="menu-price">6,50€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Amaro nonino quintessentia HERBAL ITALIAN</h4></div><div class="menu-price">8,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Lillet blanc FLOWER/CITRIC FRENCH</h4></div><div class="menu-price">8,90€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Suze BITTER GENANCIA FRENCH</h4></div><div class="menu-price">9,90€</div></div>
+
+
+</div>
+
+
+<!-- Aguas -->
+<div class="menu-category">
+<h3>Agua</h3>
+
+<div class="menu-item"><div class="menu-item-info"><h4>AGUA MINERAL FIJI 500ml</h4></div><div class="menu-price">8,50€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>AGUA MINERAL FIJI 1L</h4></div><div class="menu-price">14€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>AGUA CON GAS VOSS 375ml</h4></div><div class="menu-price">12€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>AGUA CON GAS VOSS 800ml</h4></div><div class="menu-price">15€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>AGUA DE COCO VITA COCO 1L</h4></div><div class="menu-price">15€</div></div>
+
+
+</div>
+
+<!-- Zumos y Te -->
+<div class="menu-category">
+<h3>Zumos y te</h3>
+
+<div class="menu-item"><div class="menu-item-info"><h4>Té blanco de jazmín premium cold/hot</h4></div><div class="menu-price">7,50€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Té casero de frambuesas y limón cold/hot</h4></div><div class="menu-price">7,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Té casero de moras y menta cold/hot</h4></div><div class="menu-price">8,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Sorbete casero de sandía con té de jazmín</h4></div><div class="menu-price">8,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Zumo casero de naranja y fresa exprimido al momento</h4></div><div class="menu-price">7,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Zumo casero de arándanos frescos</h4></div><div class="menu-price">8,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Batido casero de kiwi y banana</h4></div><div class="menu-price">10,50€</div></div>
+
+</div>
+
+<!-- Refrescos premium -->
+<div class="menu-category">
+<h3>Refrescos premium</h3>
+
+<div class="menu-item"><div class="menu-item-info"><h4>Schweppes selection tónica hibiscus</h4></div><div class="menu-price">4,80€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Fever-Tree premium indian tonic</h4></div><div class="menu-price">4,40€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>LE TRIBUTE premium tonic</h4></div><div class="menu-price">12€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Appletiser refresco manzana</h4></div><div class="menu-price">4,50€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Jarritos pineapple lemonade</h4></div><div class="menu-price">6,50€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Jarritos mexican cola</h4></div><div class="menu-price">6,50€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Belvoir raspberry & rose</h4></div><div class="menu-price">22€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Belvoir elderflower pressé</h4></div><div class="menu-price">4,50€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Red Bull (sandía, juneberry, albaricoque y fresa, coco y arándano)</h4></div><div class="menu-price">6,00€</div></div>
+
+</div>
+
+<!--Ginger beer-->
+<div class="menu-category">
+<h3>Ginger beer</h3>
+
+<div class="menu-item"><div class="menu-item-info"><h4>LE TRIBUTE premium ginger beer</h4></div><div class="menu-price">8,50€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Fever-tree premium ginger beer</h4></div><div class="menu-price">13,50€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Thomas Henry premium ginger ale</h4></div><div class="menu-price">9,00€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Fever-tree premium ginger ale</h4></div><div class="menu-price">5,90€</div></div>
+
+</div>
+
+<!--Ginger beer-->
+<div class="menu-category">
+<h3>Kambuchas Bio</h3>
+<div class="menu-item"><div class="menu-item-info"><h4>Captain kombucha original’s</h4></div><div class="menu-price">8,50€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Captain kombucha ginger-lemon</h4></div><div class="menu-price">9,50€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Captain kombucha granada</h4></div><div class="menu-price">9,50€</div></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Captain kombucha coconut</h4></div><div class="menu-price">9,50€</div></div>
+
+</div>
+
+<!-- ==================== CARTE DES VINS ==================== -->
+
+
+  <!-- BLANCS -->
+  <div class="menu-category">
+    <h3>Vinos blanco</h3>
+    <div class="menu-item">
+      <div class="menu-item-info">
+        <h4>Château Suduiraut 2013 - 1er Cru Classé</h4>
+        <p>France · Bordeaux</p>
+      </div>
+      <div class="menu-price">212€ / 35,50€</div>
+    </div>
+    <div class="menu-item">
+      <div class="menu-item-info">
+        <h4>Finca las Caraballes Verdejo 2023</h4>
+        <p>España · Mallorca</p>
+      </div>
+      <div class="menu-price">42€ / 8€</div>
+    </div>
+    <div class="menu-item">
+      <div class="menu-item-info">
+        <h4>Binigrau Nounat</h4>
+        <p>España · Mallorca</p>
+      </div>
+      <div class="menu-price">55€ / 12€</div>
+    </div>
+  </div>
+
+  <!-- TINTOS -->
+  <div class="menu-category">
+    <h3>Vinos tinto</h3>
+    <div class="menu-item">
+      <div class="menu-item-info">
+        <h4>Chateau la Grave Triguant de Boisset 2015</h4>
+        <p>France</p>
+      </div>
+      <div class="menu-price">170€ / 35€</div>
+    </div>
+    <div class="menu-item">
+      <div class="menu-item-info">
+        <h4>Pago de los Capellanes Crianza</h4>
+        <p>España</p>
+      </div>
+      <div class="menu-price">60€ / 12€</div>
+    </div>
+    <div class="menu-item">
+      <div class="menu-item-info">
+        <h4>Trispol</h4>
+        <p>España</p>
+      </div>
+      <div class="menu-price">45€ / 9€</div>
+    </div>
+  </div>
+
+  <!-- ROSADOS -->
+  <div class="menu-category">
+    <h3>Vinos rosado</h3>
+    <div class="menu-item">
+      <div class="menu-item-info">
+        <h4>Domaine Tempier Bandol Rosé</h4>
+        <p>France · Provence</p>
+      </div>
+      <div class="menu-price">100€ / 22€</div>
+    </div>
+    <div class="menu-item">
+      <div class="menu-item-info">
+        <h4>Marques de Murrieta Primer 2024</h4>
+        <p>España</p>
+      </div>
+      <div class="menu-price">110€ / 23€</div>
+    </div>
+    <div class="menu-item">
+      <div class="menu-item-info">
+        <h4>Macia Batle Margalida Llompart Rosat 2024</h4>
+        <p>Mallorca</p>
+      </div>
+      <div class="menu-price">30€ / 7€</div>
+    </div>
+  </div>
+
+  <!-- DULCES -->
+  <div class="menu-category">
+    <h3>Vinos dulce</h3>
+    <div class="menu-item">
+      <div class="menu-item-info">
+        <h4>Dr. Loosen DR.L. Bros Riesling</h4>
+        <p>Alemania · Mosel</p>
+      </div>
+      <div class="menu-price">39€ / 6€</div>
+    </div>
+    <div class="menu-item">
+      <div class="menu-item-info">
+        <h4>Moscatel Rare 2019</h4>
+        <p>España</p>
+      </div>
+      <div class="menu-price">100€ / 19€</div>
+    </div>
+    <div class="menu-item">
+      <div class="menu-item-info">
+        <h4>Morttix Dolc de Gel</h4>
+        <p>Mallorca</p>
+      </div>
+      <div class="menu-price">70€ / 17,50€</div>
+    </div>
+  </div>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+

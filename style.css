@@ -1,0 +1,195 @@
+/* ================= RESET DE BASE ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= STYLE GLOBAL ================= */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0b0b0b;
+    color: #ffffff;
+}
+
+/* ================= HEADER ================= */
+.header {
+    display: flex;
+    justify-content: center; /* centre tout le groupe */
+    align-items: center;
+    gap: 40px; /* espace entre logo et menu */
+    padding: 20px 60px;
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.logo {
+  width: 100px;      /* ajuste la taille à ce que tu veux */
+  height: 100px;     /* même taille que width pour un cercle parfait */
+  border-radius: 50%; /* ça rend l'image ronde */
+  object-fit: cover;  /* garde les proportions et remplit le cercle */
+}
+
+
+
+/* MENU */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    color: #d4af37;
+}
+
+/* BOUTON RESERVER */
+.btn-reserver {
+    border: 1px solid #d4af37;
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+
+/* ================= HERO ================= */
+.hero {
+    height: 90vh;
+
+    /* 👉 ICI TU AJOUTERAS L'IMAGE DE FOND */
+    /* Exemple : */
+    background-image: url("photo.jpg");
+    
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* CONTENU HERO */
+.hero-content {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.hero-content h2 {
+    font-size: 48px;
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* BOUTON PRINCIPAL */
+.btn-principal {
+    background-color: #d4af37;
+    color: black;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 30px;
+}
+
+/* ================= PRESENTATION ================= */
+.presentation {
+    padding: 80px 20%;
+    text-align: center;
+}
+
+.presentation h3 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #d4af37;
+}
+
+/* ================= PILIERS ================= */
+.piliers {
+    display: flex;
+    justify-content: space-around;
+    padding: 60px 10%;
+}
+
+.pilier {
+    width: 30%;
+    background-color: #111;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.pilier h4 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #d4af37;
+}
+
+/* ================= CTA ================= */
+.cta {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #111;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: black;
+    font-size: 14px;
+}
+
+
+
+
+
+/* ===== POPUP CONFIRMATION ===== */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  display: none;               /* caché par défaut */
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.popup-box {
+  background: #111;
+  padding: 30px 40px;
+  border-radius: 12px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.8);
+}
+
+.popup-box h2 {
+  color: #d4af37;
+  margin-bottom: 10px;
+}
+
+.popup-box button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #d4af37;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+

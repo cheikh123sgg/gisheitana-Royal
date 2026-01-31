@@ -1,0 +1,167 @@
+<style>
+
+.menu-section {
+  padding: 80px 20px;
+  background: #0b0b0b;
+  color: #fff;
+}
+
+.menu-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.menu-title h2 {
+  font-size: 36px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.menu-title p {
+  color: #d4af37;
+  font-size: 16px;
+}
+
+
+.reservation-form {
+  max-width: 600px;
+  margin: auto;
+  background: #111;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+}
+
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #333;
+  background: #000;
+  color: #fff;
+  font-size: 15px;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #d4af37;
+  box-shadow: 0 0 0 2px rgba(212,175,55,0.2);
+}
+
+.btn-reserver {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  background: linear-gradient(135deg, #d4af37, #f5d76e);
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #000;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 8px 20px rgba(212,175,55,0.35);
+}
+
+/* 👉 AU SURVOL */
+.btn-reserver:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(212,175,55,0.6);
+}
+
+/* 👉 AU CLIC */
+.btn-reserver:active {
+  transform: scale(0.97);
+  box-shadow: 0 4px 12px rgba(212,175,55,0.4);
+}
+
+/* 👉 ACCESSIBILITÉ */
+.btn-reserver:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(212,175,55,0.5);
+}
+
+
+
+
+
+</style>
+
+<!-- ==================== SECTION RÉSERVATION ==================== -->
+<section class="menu-section" id="reservation">
+
+  <div class="menu-title">
+    <h2>Reservar una mesa</h2>
+    <p>Vive la experiencia Gisheitana Royale</p>
+  </div>
+
+  <form id="reservationForm" class="reservation-form">
+
+    <div class="form-group">
+      <label>Nombre completo</label>
+      <input type="text" id="name" required>
+    </div>
+
+    <div class="form-group">
+      <label>Email</label>
+      <input type="email" id="email" required>
+    </div>
+
+    <div class="form-group">
+      <label>Teléfono</label>
+      <input type="tel" id="phone" required>
+    </div>
+
+    <div class="form-group">
+      <label>Fecha</label>
+      <input type="date" id="date" required>
+    </div>
+
+    <div class="form-group">
+      <label>Hora</label>
+      <input type="time" id="time" required>
+    </div>
+
+    <div class="form-group">
+      <label>Número de personas</label>
+      <input type="number" id="guests" min="1" max="50" required>
+    </div>
+
+    <div class="form-group">
+      <label>Mensaje (opcional)</label>
+      <textarea id="message" rows="3"></textarea>
+    </div>
+
+    <button type="submit" class="btn-reserver">Confirmar la reserva</button>
+
+    <p id="reservationError" style="color:red; margin-top:10px;"></p>
+    <p id="reservationSuccess" style="color:#d4af37; margin-top:10px;"></p>
+
+  </form>
+
+  <div id="reservationPopup" class="popup-overlay">
+  <div class="popup-box">
+    <h2>🎉 Reserva confirmada</h2>
+    <p>Su reserva ha sido confirmada con éxito<br>
+    Te esperamos en  <strong>Gisheitana Royale</strong>.</p>
+    <button onclick="closePopup()">OK</button>
+  </div>
+</div>
+
+
+</section>
